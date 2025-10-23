@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>stellarprofile</title>
+    <style>
+
+body{
+    font-family: Arial,  sans-serif;
+    background-color: #1d1f21;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+    color: #f4f4f4;
+}
+.profile-card{
+    background-color: #2d2e34;
+    width: 300px;
+    border-radius: 10px;
+    overflow: hidden
+}
+.profile-header{
+    text-align: center;
+    padding: 20px;
+}
+.profile-header img{
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin-bottom: 15px;
+}
+.profile-header h1{
+    margin: 0;
+    font-size: 24px;
+
+}
+.profile-header p{
+    font-size: 14px;
+    color: #b0b0b0;
+}
+.social-links{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 10px 0;
+    background-color: #1f2023;
+}
+.social-link{
+
+    text-decoration: none;
+    color:#f4f4f4 ;
+    font-weight: bold;
+    text-transform:uppercase ;
+    font-size: 12px;
+    margin: 5px;
+    transition:color 0.3s ease ;
+}
+.social-link :hover{
+    color:#f9c744;
+}
+    </style>
+</head>
+<body>
+    <div class="profile-card">
+        <div class="profile-header">
+            <img src="stella.jpg" alt="agu stella" class="profile-img">
+            <h1>
+                Agu Stella
+            </h1>
+            <P>Abuja, Nigeral</P>
+            <p> "frontend developer and avid reader."</p>
+        </div>
+        <div class="social-links">
+            <a href="https://github.com/" class="social-link">GITHUB</a>
+            
+              <a href="https://www.linkedin.com/feed/?trk=guest_homepage-basic_nav-header-signin" class="social-link">LINKEDIN</a>
+              
+              <a href="https://x.com/Stellchi7?t=M8ivmM2im1uvo-0KPEoiaw&s=09" class="social-link">TWITTER</a>
+                
+              <a href="https://www.instagram.com/chinenyenwastella2/" class="social-link">INSTERGRAM</a>
+                   
+              
+              <a href="#" class="social-link">FRONTEND MENTOR</a>
+        </div>
+    </div>
+</body>
+</html>
